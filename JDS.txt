@@ -1,0 +1,1386 @@
+1. Job Title: Network Engineer – Shakumbhari Enterprises (Entry-Level)
+
+Required Experience: 0–1 years (fresher role).
+Skills: Basic understanding of computer networks and troubleshooting of
+network technologies. Knowledge of networking fundamentals (routers,
+switches, etc.) and ability to diagnose issues.
+Responsibilities: Handle network setup and connectivity issues for
+clients; perform basic network troubleshooting and management tasks.
+Assist senior engineers in maintaining network uptime.
+Employment Type: Full-time, On-site.
+Location: Jagjit Nagar, Delhi, India.
+Source URL: Indeed – Shakumbhari Enterprises Network Engineer (Delhi)
+
+2. Job Title: Network Engineer (Fresher) – Optimal Telemedia Pvt. Ltd.
+
+Required Experience: 0–1 years (fresher friendly).
+Skills: Familiarity with computer networks, ability to install/configure
+network equipment (routers, switches), basic cybersecurity knowledge.
+Responsibilities: Maintain and administer computer networks; install and
+configure network equipment (e.g. routers, firewalls). Update virus
+protection and ensure data security on the network.
+Employment Type: Full-time, On-site.
+Location: Prahlad Nagar, Ahmedabad, Gujarat, India.
+Source URL: Indeed – Optimal Telemedia Network Engineer (Ahmedabad)
+
+3. Job Title: Network Engineer – VKAN V Solutions Pvt. Ltd.
+
+Required Experience: ~1–3 years (junior level).
+Skills: Knowledge of network design (LAN/WAN), VLANs, Spanning Tree
+Protocol, routing protocols (e.g. OSPF/BGP), and firewall
+configurations. Ability to design and implement network architectures.
+Responsibilities: Design and implement new network architectures and
+infrastructure to meet organizational needs. Configure and install
+networking hardware; ensure network reliability and performance.
+Troubleshoot network issues as needed.
+Employment Type: Full-time, On-site.
+Location: Chennai, Tamil Nadu, India.
+Source URL: Indeed – VKAN V Solutions Network Engineer (Chennai)
+
+4. Job Title: Network Engineer – Media Solutions
+
+Required Experience: ~1–3 years.
+Skills: Proficiency in network hardware (routers, switches), network
+design and implementation, understanding of aligning networks with
+business needs.
+Responsibilities: Create and configure network architectures that align
+with organizational requirements; install and configure network hardware
+(routers, switches, etc.). Monitor network performance and ensure
+reliability of connectivity.
+Employment Type: Full-time, On-site.
+Location: Yeshwanthpur, Bengaluru, Karnataka, India.
+Source URL: Indeed – Media Solutions Network Engineer (Bengaluru)
+
+5. Job Title: Hardware & Network Engineer (Fresher) – UniSoft Technologies
+
+Required Experience: 0 years (fresher).
+Skills: Basic hardware and networking skills; ability to install and
+configure network peripherals (printers, scanners); troubleshooting of
+network performance issues.
+Responsibilities: Monitor network performance and troubleshoot issues as
+they arise. Install and configure network hardware like printers and
+scanners. Maintain network hardware and ensure reliable operation.
+Employment Type: Full-time, On-site (Permanent, Fresher role).
+Location: Dharampeth, Nagpur, Maharashtra, India.
+Source URL: Indeed – UniSoft Tech Hardware & Network Engineer (Nagpur)
+
+6. Job Title: Network Engineer – Hire Fast HR Solution
+
+Required Experience: 0–1 years (fresher acceptable).
+Skills: Willingness to work in 24×7 shifts; basic networking knowledge.
+Good communication and adaptability to rotational shifts.
+Responsibilities: Monitor and support network operations on a 24×7 basis
+(shift work). Assist in network troubleshooting and escalate issues as
+needed. (Salary and specifics depend on interview performance).
+Employment Type: Full-time, On-site (Permanent, Fresher role).
+Location: Andheri East, Mumbai, Maharashtra, India.
+Source URL: Indeed – Hire Fast HR Solution Network Engineer (Mumbai)
+
+7. Job Title: Hardware & Network Engineer (Fresher) – Live Deftsoft Informatics Pvt. Ltd.
+
+Required Experience: 0 years (Fresh graduate).
+Skills: Knowledge of network configuration and troubleshooting;
+understanding of web server, email server, DNS, and GIT basics; AWS
+knowledge is a plus.
+Responsibilities: Configure, install, and troubleshoot networks
+(LAN/WAN). Ensure servers (web, email, DNS) are set up correctly and
+functioning. Perform basic network security checks.
+Employment Type: Full-time, On-site.
+Location: Mohali, Punjab, India.
+Source URL: Indeed – Live Deftsoft Hardware & Network Engineer (Mohali)
+
+8. Job Title: Network Engineer – GTS Technosoft Pvt. Ltd.
+
+Required Experience: ~2–4 years.
+Skills: Experience with network monitoring and upgrades; ability to
+document network changes; knowledge of patching and maintaining network
+systems.
+Responsibilities: Monitor network performance and ensure system
+availability and reliability. Perform network upgrades and apply
+patches; maintain documentation of network configurations.
+Employment Type: Full-time, On-site.
+Location: Baner, Pune, Maharashtra, India.
+Source URL: Indeed – GTS Technosoft Network Engineer (Pune)
+
+9. Job Title: Hardware & Networking Engineer – Naethra Technologies
+
+Required Experience: ~1–3 years.
+Skills: Ability to create accurate network diagrams and documentation;
+strong analytical and problem-solving skills in networking. Familiarity
+with planning network communication systems.
+Responsibilities: Design and plan network communication systems with
+proper documentation. Ensure network designs meet organizational
+requirements; assist in network implementation and troubleshooting.
+Employment Type: Full-time, On-site.
+Location: Chennai, Tamil Nadu, India.
+Source URL: Indeed – Naethra Tech Hardware & Networking Engineer
+(Chennai)
+
+10. Job Title: Field Network Engineer – Konverge Technologies Pvt. Ltd. (Fresher)
+
+Required Experience: 0–1 years (entry-level field role).
+Skills: Strong understanding of networking protocols (TCP/IP, Ethernet,
+etc.) and basic routing/switching concepts. Good troubleshooting skills
+and ability to work in the field installing network hardware. Customer
+service and communication skills.
+Responsibilities: Install, maintain, and troubleshoot network
+hardware/software on client sites, ensuring reliable network operation.
+Implement new network solutions and resolve network issues in the field
+under guidance. Document network configurations and field service
+reports.
+Employment Type: Full-time, On-site (field work).
+Location: Pune, Maharashtra, India (field role, serving various client
+sites).
+Source URL: Glassdoor – Konverge Field Network Engineer (Pune)
+
+11. Job Title: Jr. Network Engineer / Network Engineer – Autobahn Trucking Corp. Pvt. Ltd.
+
+Required Experience: 0–2 years (junior level).
+Skills: Basic networking knowledge, ability to monitor network
+performance, manage network security settings, and troubleshoot issues.
+Familiarity with network monitoring tools and security configurations.
+Responsibilities: Monitor network performance and promptly troubleshoot
+network issues. Manage network security configurations to maintain a
+secure environment (e.g. implementing firewall rules). Coordinate with
+team to ensure network uptime.
+Employment Type: Full-time, On-site.
+Location: Kochi, Kerala, India.
+Source URL: Indeed – Autobahn Trucking Jr. Network Engineer (Kochi)
+
+12. Job Title: Network & Services Operation New Associate – Accenture
+
+Required Experience: 0–1 years (associate level, suitable for fresh
+graduates).
+Skills: Basic understanding of virtual network functions and telecom
+hardware; ability to follow standard operating procedures for network
+operations; ticket management skills.
+Responsibilities: Manage client tickets related to network operations;
+coordinate network function deployments and maintenance. Work with
+routers/base stations software – assist in handling both hardware and
+software aspects of network operations under guidance.
+Employment Type: Full-time, On-site (Accenture office environment).
+Location: Hyderabad, Telangana, India.
+Source URL: Indeed – Accenture Network & Services Ops Associate
+(Hyderabad)
+
+13. Job Title: Network Associate (L1) – Skylink Fibernet Pvt. Ltd.
+
+Required Experience: ~1 year (entry-level network support).
+Skills: Knowledge of basic network monitoring and troubleshooting;
+ability to document issues and escalate appropriately. Familiarity with
+network fundamentals and customer service skills.
+Responsibilities: Monitor network performance and resolve basic network
+issues at the L1 level. Document unresolved issues and escalate to L2/L3
+engineers with proper details for further resolution. Ensure customer
+connectivity issues are handled promptly.
+Employment Type: Full-time, On-site.
+Location: Coimbatore, Tamil Nadu, India.
+Source URL: Indeed – Skylink Fibernet Network Associate L1 (Coimbatore)
+
+14. Job Title: Data Centre Engineer – Max Systems Pvt. Ltd.
+
+Required Experience: ~2–4 years.
+Skills: Certification in data center or network (CompTIA Server+, CCNA,
+etc.). Ability to operate and monitor data center infrastructure
+(servers, storage, network devices); knowledge of server hardware and
+networking basics.
+Responsibilities: Operate and monitor data center infrastructure
+including servers and storage systems. Ensure proper installation and
+upkeep of network cabling and equipment in the data center. Perform
+regular checks and maintenance on power, cooling, and networking to
+prevent downtime.
+Employment Type: Full-time, On-site (data center environment).
+Location: Hauz Khas Village, Delhi, India.
+Source URL: Indeed – Max Systems Data Centre Engineer (Delhi)
+
+15. Job Title: Hardware and Networking Engineer – Econship Tech Pvt. Ltd.
+
+Required Experience: ~1–3 years.
+Skills: Ability to monitor network performance and security; basic
+system administration; knowledge of troubleshooting hardware and network
+issues. Good attention to detail for following multi-step procedures
+(e.g. aptitude tests in hiring).
+Responsibilities: Monitor overall network performance and ensure network
+security measures are in place. Provide first-level support for
+hardware/network issues and escalate as needed. Follow standard
+operating procedures and checklists for network maintenance. (Note:
+Hiring process includes aptitude tests as indicated in job details.)
+Employment Type: Full-time, On-site.
+Location: Navi Mumbai, Maharashtra, India.
+Source URL: Indeed – Econship Tech Hardware & Networking Engineer
+(Mumbai)
+
+16. Job Title: NOC Engineer (Level 2/3) – Skylink Fibernet Pvt. Ltd.
+
+Required Experience: ~3–5 years (intermediate to senior NOC role).
+Skills: Experience with network uptime monitoring, incident response,
+and firewall/security configuration. Strong coordination skills to work
+with L1 teams and network architects. Familiarity with network
+operations center practices and escalation protocols.
+Responsibilities: Ensure network uptime by working closely with L1
+support, field engineers, and network architects. Handle advanced
+network issues and configurations, including network security and
+firewall settings. Act as an escalation point for complex incidents,
+maintaining documentation of incidents and solutions.
+Employment Type: Full-time, On-site (NOC environment).
+Location: Coimbatore, Tamil Nadu, India.
+Source URL: Indeed – Skylink Fibernet NOC Engineer L2/L3 (Coimbatore)
+
+17. Job Title: Hardware & Network Engineer – Sai Services
+
+Required Experience: ~1–3 years.
+Skills: Ability to install and maintain hardware systems and networks;
+general IT support skills; troubleshooting of day-to-day IT issues.
+Basic knowledge of both hardware maintenance and network support.
+Responsibilities: Install, maintain, and troubleshoot hardware and
+network systems for the organization. Provide daily IT support to users,
+ensuring that computers, network connections, and related hardware
+operate smoothly. Support routine IT operations and coordinate with
+vendors if needed.
+Employment Type: Full-time, On-site.
+Location: Visakhapatnam, Andhra Pradesh, India.
+Source URL: Indeed – Sai Services Hardware & Network Engineer
+(Visakhapatnam)
+
+18. Job Title: Network Engineer – Beta Space
+
+Required Experience: ~1–3 years.
+Skills: Hands-on skills in managing day-to-day internet and network
+support; basic IT hardware support knowledge; ability to configure
+routers and load balancers.
+Responsibilities: Manage daily internet and network support for the
+organization (ensure stable connectivity for users). Configure routers
+and load balancers as needed to optimize network traffic. Provide basic
+IT hardware support as part of network operations.
+Employment Type: Full-time, On-site.
+Location: Gandhipuram, Coimbatore, Tamil Nadu, India.
+Source URL: Indeed – Beta Space Network Engineer (Coimbatore)
+
+19. Job Title: Network Engineer – Sinrorobotics Pvt. Ltd.
+
+Required Experience: 0–2 years (including freshers with up to ~1 year
+experience).
+Skills: Basic understanding of IP protocols (TCP/IP, DNS, DHCP) and
+networking hardware; knowledge of VPN, SDN, and AWS networking
+fundamentals. Relevant certifications (CCNA, CCNP, Network+ or JNCIA)
+are a plus. Good communication and problem-solving abilities.
+Responsibilities: Execute complete networking setup and maintenance
+tasks under supervision. Install and configure network switches and
+ensure network performance is optimal (perform maintenance,
+troubleshooting). Maintain network documentation and support network
+security measures. Note: Role involves 50% travel to client sites as
+needed.
+Employment Type: Full-time, On-site.
+Location: India (work involves travel; base location not explicitly
+specified).
+Source URL: Glassdoor – Sinrorobotics Network Engineer (Entry-level)
+
+20. Job Title: Network Engineer – iPAC Automation Pvt. Ltd. (Mid-Level)
+
+Required Experience: 4–10 years (candidates in mid-career range).
+Skills: Strong knowledge of firewalls, routers, switches (FortiGate,
+Juniper, Sophos firewalls; Cisco & Hirschmann industrial switches).
+Experience with network monitoring tools (e.g. WhatsUp Gold) and
+cybersecurity best practices. Relevant certifications (CCNA, CCNP
+Security, etc.) are required.
+Responsibilities: Design, configure, implement, and troubleshoot network
+infrastructure including firewalls, routers, and switches. Manage DMZ
+networks and review logs for firewalls/IPS. Administer network security
+policies (VPN, NAT, intrusion prevention). Oversee network monitoring
+systems and conduct regular performance and security checks. Respond to
+network incidents/outages and perform root cause analysis. Maintain
+detailed network documentation and change records.
+Employment Type: Full-time, On-site.
+Location: Pune, Maharashtra, India (with travel as required).
+Source URL: Glassdoor – iPAC Automation Network Engineer (Pune, 5+ yrs)
+
+21. Job Title: Network Engineer – DWF (Legal Services Firm) (Senior Network Engineer role)
+
+Required Experience: 5+ years in network engineering (especially in
+third-line support roles).
+Skills: Advanced LAN/WAN knowledge (TCP/IP, DNS, DHCP, VPNs). Hands-on
+with Cisco, Juniper, Palo Alto, Fortinet devices. Proficiency in network
+monitoring (SolarWinds or similar) and network documentation. Excellent
+troubleshooting and communication skills. Relevant certifications
+(CCNP/CCIE or equivalent) highly desirable.
+Responsibilities: Provide Tier-3 advanced network support, resolving
+complex network issues escalated from lower support levels. Monitor
+network performance, identify bottlenecks, and ensure efficient, secure
+operations. Maintain detailed network documentation (configs, diagrams,
+SOPs) for the organization. Collaborate with first/second-line support
+and other IT teams to ensure seamless network integration and
+operations. Manage and maintain L2/L3 switches, routers, and
+multi-platform firewalls (Cisco, Juniper, etc.). Design and deploy
+functional networks (LAN, WLAN, WAN), including routers, firewalls,
+SD-WAN, VPN, QoS. Perform network changes in a controlled manner and
+participate in a 24×7 on-call rotation for critical incident resolution.
+Employment Type: Full-time, On-site (with potential on-call work).
+Location: India (flexible location; global company presence – e.g.,
+position noted in Delhi office).
+Source URL: Glassdoor – DWF Senior Network Engineer
+
+22. Job Title: Network Engineer L2/L3 – ASI-Apex Sourcing
+
+Required Experience: 3–5 years in IT network engineering.
+Skills: Strong understanding of network protocols, configurations, and
+troubleshooting (TCP/IP, DNS, DHCP, etc.). Familiarity with managing
+routers, switches, firewalls (Cisco, Fortinet or similar) and VPN
+technologies. Documentation skills and ability to create network guides.
+Relevant certifications like CCNA or CompTIA Network+ preferred.
+Willingness to work night shifts if required.
+Responsibilities: Provide remote troubleshooting and support to clients
+for network issues, minimizing downtime. Troubleshoot complex network
+problems involving routing protocols (e.g. OSPF), QoS policies, DHCP/DNS
+issues. Configure and manage networking hardware (routers, switches,
+firewalls) for clients. Monitor network performance, identify issues,
+and implement effective solutions proactively. Assist with VPN setup and
+maintenance for client networks. Develop and maintain documentation for
+network configurations and troubleshooting procedures. Collaborate with
+internal and client teams to deliver tailored network solutions and stay
+up-to-date with emerging networking technologies.
+Employment Type: Full-time, Permanent.
+Location: New Delhi (Mohan Cooperative Industrial Area), Delhi, India.
+Source URL: Glassdoor – ASI-Apex Network Engineer L2/L3 (Delhi)
+
+23. Job Title: Cisco Enterprise Network Engineer – MDS Global IT (Remote)
+
+Required Experience: 5+ years in enterprise networking.
+Skills: Cisco expertise – hands-on with Cisco routers, switches,
+firewalls, wireless controllers. Deep understanding of networking
+protocols (TCP/IP, OSPF, BGP, MPLS, VLANs, QoS). Cisco Certified
+Internetwork Expert (CCIE) strongly preferred. Skills in network
+security (access controls, VPNs, IDS/IPS) and compliance standards.
+Experience with network monitoring tools. Strong analytical and
+problem-solving abilities, plus mentoring skills for guiding junior
+engineers.
+Responsibilities: Network Design & Implementation: Plan, design, and
+deploy scalable Cisco-based network solutions for enterprise clients.
+Configure Cisco routers, switches, firewalls, and wireless controllers
+to meet business needs. Conduct network capacity planning and
+performance tuning for optimization. Network Troubleshooting & Support:
+Monitor and maintain network infrastructure to ensure high availability.
+Diagnose and resolve complex network issues proactively and reactively,
+minimizing downtime. Perform root cause analysis on network incidents
+and implement corrective actions. Network Security: Implement and
+enforce network security measures (firewalls, VPNs, access controls).
+Conduct regular security assessments/audits and ensure compliance with
+standards (e.g., PCI-DSS). Documentation & Reporting: Maintain accurate
+network documentation (diagrams, configs, SOPs) and produce reports on
+network performance and trends. Collaboration: Work with
+cross-functional teams (network architects, sysadmins, security) to
+deliver integrated network services. Mentor junior network engineers and
+lead technical initiatives to grow the network practice.
+Employment Type: Full-time, Remote (Work-from-home).
+Location: Remote in India (company based in Delhi; candidates from
+anywhere in India).
+Source URL: Glassdoor – MDS Global IT Cisco Network Engineer (Remote)
+
+24. Job Title: Senior Network Engineer – UpSmart Solutions (Remote, Pune Preferred)
+
+Required Experience: 6+ years in enterprise network engineering.
+Skills: Network Security & Cloud: Hands-on experience with Zscaler
+internet access (ZIA) and Zscaler private access (ZPA) solutions. Strong
+expertise in Cisco routers and switches (global enterprise setting).
+Solid knowledge of routing protocols, VPNs, firewalls, and general
+network security principles. Experience in multi-site/global networks,
+with excellent communication and documentation skills. Preferred
+certifications: Zscaler Certified Professional, Cisco CCNP, Juniper
+JNCIA (or equivalents).
+Responsibilities: Design & Configure Networks: Design, configure, and
+manage secure, scalable network environments for clients. Administer and
+fine-tune Zscaler ZIA/ZPA configurations across distributed systems
+(ensuring reliable remote access and internet security). Network
+Operations: Manage and troubleshoot Cisco enterprise routers and
+switches worldwide, optimizing performance and reliability. Monitor
+network performance, conduct regular assessments (audits, health
+checks), and proactively resolve issues to minimize downtime. Security &
+Compliance: Support network security compliance initiatives and work
+with security teams to enforce standards and best practices across the
+network. Provide Level-3 escalation support for critical network
+incidents, resolving complex issues promptly. Documentation & Projects:
+Document network designs, configurations, and operational procedures
+thoroughly. Participate in network infrastructure projects (rollouts,
+upgrades, migrations) and possibly lead sub-projects. Mentor junior
+engineers if needed and contribute to continuous improvement of network
+operations.
+Employment Type: Full-time, Remote (Work-from-home; may occasionally
+meet in Pune office).
+Location: Pune, Maharashtra, India (remote role, candidates near Pune
+preferred).
+Source URL: UpSmart Solutions – Senior Network Engineer (Remote)
+
+25. Job Title: Senior Network Engineer – Five9 (Acqueon Team)
+
+Required Experience: 8+ years in networking and network security roles.
+Skills: Enterprise Network & Security: Expertise in enterprise network
+design, implementation, and operations. Strong hands-on knowledge of
+Cisco networking (L2/L3 switches including Nexus, routers) and Meraki
+wireless networks. Proficiency in configuring routing protocols (OSPF,
+EIGRP, BGP) and network services (HSRP, DHCP, QoS, ACLs on Cisco
+devices). Experience with enterprise firewalls (Cisco ASA, Fortinet,
+Palo Alto) and network access control (Cisco ISE). Must have CCNA/CCNP
+(mandatory); PCNSE or other security certs preferred. Knowledge of
+SD-WAN and network automation tools is a plus. Excellent communication
+for stakeholder interaction.
+Responsibilities: Network Design & Expansion: Design and implement
+secure network solutions tailored to enterprise needs, including
+LAN/WAN/WLAN architecture. Plan, document, and execute network changes
+and extensions (e.g. new site integrations). Maintain corporate network
+architecture and update it as the company grows. Configure and manage
+routing (OSPF, EIGRP, BGP) and network redundancy protocols (HSRP) on
+Cisco networks. Implement and manage VLANs, VPNs (IPSec) and other
+network infrastructure components. Network Operations: Operate and
+maintain Cisco switches, routers (including Nexus 9k), and Meraki
+wireless networks, ensuring minimal downtime. Monitor network
+performance; perform root cause analysis and resolve network/security
+issues within defined SLAs. Define and track network KPIs, reporting on
+performance and reliability weekly. Security Management: Operate and
+monitor Cisco ASA, Fortinet, and Palo Alto firewalls (using Panorama for
+central management). Utilize Cisco ISE for advanced network access
+control and ensure enforcement of security policies. Conduct network
+security audits and continuous improvements to meet or exceed compliance
+standards. Develop disaster recovery plans focusing on network and
+operational security continuity. Qualifications & Collaboration:
+Communicate effectively with global team members (US-based counterparts)
+and local stakeholders. Handle complex issues and tight deadlines with
+professionalism. Possibly adopt a hybrid work arrangement as this role
+is affiliated with Acqueon’s office in Bengaluru (mix of in-office and
+remote work).
+Employment Type: Full-time, Hybrid (Work in Bengaluru office with
+flexibility).
+Location: Bengaluru, Karnataka, India.
+Source URL: BuiltIn – Five9 Senior Network Engineer (Bangalore)
+
+26. Job Title: ICC Network Engineer – Rootshell (for AT&T project)
+
+Required Experience: 1–3 years of hands-on networking experience.
+Skills: Good understanding of core networking concepts: IP addressing
+and subnetting, VLAN configuration, Spanning Tree Protocol, routing
+protocols (RIP, EIGRP, OSPF, BGP). Familiarity with firewalls and access
+control lists, plus knowledge of fiber/copper cabling and passive
+components. Experience with network diagramming tools. Knowledge of
+Cisco Voice technologies (gateways, CUCM, VoIP phones, Avaya systems) is
+an added advantage.
+Responsibilities: Support implementation and maintenance of AT&T’s
+network infrastructure in a large project environment. Assist in
+designing IP address schemes and VLAN setups for new network segments.
+Configure and troubleshoot network switches and routers under guidance
+of senior engineers. Monitor and maintain routing protocol
+configurations (ensure proper route advertisement and convergence).
+Enforce network access control lists (ACLs) and basic firewall policies
+as directed. Document network diagrams and changes. The role involves
+working 6 days a week and supporting 24×7 operations in rotating shifts
+(including night shifts).
+Employment Type: Full-time (1-Year Contract position for AT&T project
+via Rootshell).
+Location: Chennai, Tamil Nadu, India (project office/site for AT&T).
+Source URL: SmartRecruiters – Rootshell ICC Network Engineer (Chennai)
+
+27. Job Title: Senior Network Engineer – Toku Pte Ltd. (Hybrid)
+
+Required Experience: ~5+ years in network design/administration (senior
+level role).
+Skills: Proficiency in configuring and managing networking hardware from
+Cisco, Juniper, and Fortinet vendors. Experience in network monitoring
+tools and performance assessment. Strong incident resolution and
+root-cause analysis skills for network issues. Knowledge of Linux
+systems and AWS networking services (VPC, Direct Connect) is a plus.
+Excellent documentation and communication abilities; capable of process
+improvement in network operations.
+Responsibilities: Network Design & Implementation: Develop and implement
+network designs ensuring scalability and security, using
+Cisco/Juniper/Fortinet technologies. Configure and install network
+hardware (routers, switches, firewalls) and ensure integration with
+existing systems. Network Administration: Manage and maintain all
+network infrastructure components, keeping them updated and optimized.
+Continuously monitor network performance and integrity using appropriate
+monitoring tools, ensuring reliability and efficiency of network
+services. Incident Resolution: Diagnose and resolve network incidents
+promptly, conducting thorough root cause analysis and implementing
+preventive measures. Be part of an on-call rotation for standby support
+during off-hours. Process Improvement: Analyze current network operation
+processes, propose and implement improvements or new processes to
+enhance performance and uptime. Reconfigure connection points or network
+setups as needed for optimization. Documentation & Maintenance: Maintain
+comprehensive documentation of network configurations, processes, and
+changes to ensure clarity and compliance. Plan and execute network
+hardware/software upgrades to uphold security and functionality
+standards. Collaboration: Work closely with cross-functional teams
+(e.g., systems, cloud, security teams) to ensure network strategies
+align with business objectives. Utilize knowledge in Linux and AWS to
+assist in network management in cloud-integrated environments.
+Employment Type: Full-time, Hybrid (combination of remote and
+in-office).
+Location: Bangalore, Karnataka, India (with hybrid option; also works
+with Kuala Lumpur team).
+Source URL: Toku Careers – Senior Network Engineer (Bangalore)
+
+28. Job Title: Trainee Network Engineer – Sysnet Global Technologies
+
+Required Experience: 0–1 years (trainee position, freshers eligible).
+Skills: Basic understanding of computer hardware and networking
+components. Any hardware/network certification or diploma is preferred.
+Familiarity with PC hardware components and fundamentals of LAN/WAN.
+Eagerness to learn on the job.
+Responsibilities: Assist senior network/field engineers in on-site
+installations and support calls. Participate in setting up hardware
+(routers, switches) under supervision. Perform basic tasks like
+connecting cables, mounting devices, and checking device indicators.
+Provide first-level support such as checking physical connections or
+rebooting devices. Document daily activities and network configurations
+as trained. Coordinate with the team to ensure all installation steps
+are completed and help maintain hardware inventory. (Job listing
+indicated qualification in hardware/networking and a diploma/B.E.).
+Employment Type: Full-time, On-site (Field support role).
+Location: Gurugram, Haryana, India.
+Source URL: Indeed – Sysnet Global Trainee Engineer (Networking)
+
+29. Job Title: Junior Technical Support Engineer – Great Techno Tycoon
+
+Required Experience: ~1+ years in tech support (junior role).
+Skills: Ability to monitor and maintain computer systems and networks.
+Good troubleshooting skills for both hardware and software issues.
+Customer support orientation and communication skills. Basic
+understanding of helpdesk operations and ticketing.
+Responsibilities: Monitor and maintain computer systems and network
+connectivity for clients. Diagnose and troubleshoot system and network
+problems, resolving hardware or software faults as they arise. Escalate
+complex issues to higher-level engineers if needed. Provide support via
+phone or in-person to end-users, ensuring minimal downtime. Keep records
+of issues and solutions, and contribute to the knowledge base for common
+problems.
+Employment Type: Full-time, On-site.
+Location: Indore, Madhya Pradesh, India.
+Source URL: Indeed – Great Techno Tycoon Jr. Tech Support (Indore)
+
+30. Job Title: Technical Support Engineer – Great Techno Tycoon
+
+Required Experience: ~3 years in technical support (higher than junior
+level).
+Skills: Strong troubleshooting for both system and network issues,
+familiarity with hardware components and software configuration. Able to
+mentor junior support staff. Good understanding of network fundamentals
+and operating systems.
+Responsibilities: Provide comprehensive tech support by monitoring and
+maintaining computer networks and systems. Troubleshoot system and
+network problems, diagnose hardware or software faults, and solve
+technical issues in a timely manner. Guide junior support engineers and
+coordinate with other teams if an issue requires additional expertise.
+Ensure high customer satisfaction by resolving tickets efficiently and
+documenting solutions.
+Employment Type: Full-time, On-site.
+Location: Indore, Madhya Pradesh, India (same company office as above).
+Source URL: Indeed – Great Techno Tycoon Tech Support Engineer
+
+31. Job Title: Senior Network Engineer – VSAM Technologies India Pvt. Ltd.
+
+Required Experience: 5+ years (senior role).
+Skills: Expertise in active network devices – switching, routing, load
+balancers, firewalls. Basic understanding of passive network
+infrastructure (LAN/WAN cabling). Proven hands-on experience in network
+engineering. Ability to interface with customers and vendors; strong
+presentation and PoC (proof-of-concept) skills. Experience in designing
+network solutions and supervising deployments.
+Responsibilities: Develop active network infrastructure designs for
+clients, including switches and routing solutions. Visit client sites to
+gather requirements and propose optimal network solutions. Prepare
+technical specifications, bills of materials, and comparison sheets for
+network projects. Create network drawings and documentation; review
+technical-commercial offers for projects. Coordinate with customers and
+vendors on network layouts and equipment placement. Serve as technical
+expert to demonstrate Proof-of-Concept to customers. Supervise
+deployment of network solutions in customer environments, ensuring
+proper installation and configuration. Liaise with OEMs, distributors,
+and vendors for solution planning and pricing. Resolve technical
+problems and perform various tests, audits, and reporting on network
+performance.
+Employment Type: Full-time, On-site.
+Location: Bhikaji Cama Place, New Delhi, India.
+Source URL: Glassdoor – VSAM Technologies Senior Network Engineer
+(Delhi)
+
+32. Job Title: Active Network Engineer (Cisco SDA & IP Telephony) – Xanika Infotech
+
+Required Experience: 6–8 years in large-scale network deployments.
+Skills: Cisco Software-Defined Access (SDA) expertise and Cisco IP
+Telephony experience. Certified CCNP/CCIE Enterprise (SDA
+specialization) and Cisco Collaboration/Telephony certifications
+(mandatory). Proven experience in mission-critical infrastructure
+(airports, large enterprises) deployments. Ability to lead deployment
+teams of engineers. Strong documentation, client-facing communication,
+and team leadership skills. Knowledge of firewall platforms (Palo Alto,
+Check Point) is a plus.
+Responsibilities: Design & Deploy Networks: Design and implement Cisco
+SDA Fabric solutions and deploy Cisco DNA Center-based networks.
+Configure and deploy Cisco IP Telephony systems in enterprise/airport
+settings. Develop High-Level and Low-Level network designs (HLD/LLD) for
+projects. Project Leadership: Lead on-site deployment teams of 8–10
+engineers during project execution, ensuring tasks are completed on
+schedule. Conduct site acceptance tests (SAT) and ensure projects close
+successfully on time. Prepare technical documentation, conduct solution
+walkthroughs for clients, and provide training as needed. Collaboration:
+Coordinate with OEMs, system integrators, and internal teams to ensure
+smooth project execution. Provide L3/L4 level troubleshooting support
+during and after deployments (handle complex network issues escalated
+from junior staff). Required Experience: Manage critical network
+deployments, including working knowledge of Cisco SDA (fabric,
+controllers) and enterprise VoIP. Maintain up-to-date knowledge of new
+Cisco solutions and best practices.
+Employment Type: Full-time, Permanent.
+Location: Gurgaon, Haryana, India (working on airport/critical
+infrastructure projects; some travel to sites may be required).
+Source URL: Glassdoor – Xanika Active Network Engineer (Gurugram)
+
+33. Job Title: Trainee Network Security Engineer – Secure Network Solutions (SNS) India
+
+Required Experience: 0–1 years (fresher or up to 6 months experience).
+Skills: Good understanding of basic networking concepts (TCP/IP, OSI
+model, routing & switching fundamentals). Basic knowledge of
+cybersecurity principles. CCNA certification is mandatory for this role.
+Eagerness to learn and strong communication skills.
+Responsibilities: Assist in configuring and managing network security
+appliances like firewalls and VPNs under supervision. Monitor network
+performance and system reliability as part of the engineering team. Help
+in installing and configuring network devices and services (routers,
+switches, load balancers, QoS settings). Perform routine network
+maintenance and apply patches or security configurations as instructed.
+Collaborate with senior security engineers in troubleshooting
+network/security issues and stay updated on the latest security threats
+and technologies. This is a learning role, offering exposure to both
+network engineering and security operations in a leading cybersecurity
+firm.
+Employment Type: Full-time, On-site.
+Location: New Delhi, Delhi, India.
+Source URL: Glassdoor – SNS Trainee Network Security Engineer (Delhi)
+
+34. Job Title: Passive Network Engineer (Structured Cabling Consultant) – Xanika Infotech
+
+Required Experience: 6–8 years in large-scale passive network
+infrastructure projects.
+Skills: Structured Cabling Expertise: Extensive experience with Cat6A
+cabling and fiber optics installations in mission-critical environments
+(airports, data centers). OEM certifications in structured cabling
+(e.g., CommScope, R&M) – mandatory. In-depth knowledge of TIA/EIA and
+ISO/IEC cabling standards. Ability to supervise large field teams (10–20
+technicians) and manage contractors. Strong documentation and project
+management skills; attention to detail and quality.
+Responsibilities: Plan & Design: Plan, design, and execute structured
+cabling projects (Cat6A and fiber) for airports, data centers, and
+enterprise sites. Create cabling layouts, bills of materials (BOMs),
+as-built drawings, and technical documentation. Ensure designs comply
+with OEM standards (e.g., CommScope, R&M) and international cabling
+standards. Deployment Oversight: Oversee rack termination, patch panel
+dressing, fiber splicing, and link testing activities on-site. Liaise
+with system integrators, contractors, OEM vendors, and certification
+agencies to coordinate smooth execution of cabling projects. Conduct
+acceptance testing of cabling links and formal handover for
+mission-critical environments. Provide ongoing support for any cabling
+incidents and plan for capacity expansions when needed. Team Leadership:
+Supervise field installation teams (10–20 members), ensuring timely and
+high-quality delivery of cabling work. Enforce quality control and
+adherence to structured cabling standards during installation. Validate
+vendor proposals and BOMs to ensure cost-effective yet high-quality
+solutions for the project. Maintenance: After deployment, maintain
+documentation of network cabling configurations, repair records, and
+upgrade plans. Support any upgrades or expansions of the passive network
+infrastructure.
+Employment Type: Full-time, On-site.
+Location: Raipur, Chhattisgarh, India (working on large infrastructure
+projects; may involve travel to project sites).
+Source URL: Glassdoor – Xanika Passive Network Engineer (Raipur)
+
+35. Job Title: Network Automation Engineer
+
+Required Experience: 6+ years in network engineering with specific
+experience in automation (scripting/programming for network tasks).
+Skills: Proficiency in Python or similar scripting languages for network
+automation. Familiarity with network automation frameworks/tools
+(Ansible, REST APIs) and understanding of network devices’
+programmability. Strong knowledge of routing & switching, and ability to
+collaborate with network engineers to optimize performance. Experience
+with CI/CD or Infrastructure-as-Code (IaC) for network configurations is
+a plus.
+Responsibilities: Develop and maintain automation scripts to streamline
+network configuration and management tasks (e.g., automated provisioning
+of VLANs, ACLs, device configurations). Work closely with the network
+engineering team to identify opportunities to automate routine tasks and
+improve efficiency. Collaborate with network engineers to ensure
+automated solutions do not impact network performance negatively.
+Monitor automated processes and network performance, making adjustments
+to scripts as needed for optimization. Document all automation workflows
+and provide training to the team on their usage. Troubleshoot and debug
+issues in network automation pipelines. Keep up with the latest in
+network automation technologies and suggest improvements to the current
+toolchain.
+Employment Type: Full-time, (role can be on-site or partially remote
+depending on the employer; many such roles allow flexibility).
+Location: Example: Bangalore, Karnataka, India (network automation roles
+often based in IT hubs; could be at a large enterprise or service
+provider).
+Source URL: Indeed – Network Automation Engineer listing
+
+36. Job Title: Network Engineer Intern – A2Z Institute
+
+Required Experience: 0 years (internship position for students or fresh
+graduates).
+Skills: Basic knowledge of computer networks and system performance
+monitoring. Willingness to learn hardware and software installation
+under guidance. Good observational skills and a proactive attitude in
+detecting network irregularities.
+Responsibilities: Monitor system performance and network operations for
+any irregularities or issues. Assist senior IT staff in installing and
+configuring hardware, software, and network components for the
+institute. Help with IT asset management tasks (keeping inventory of
+equipment). Provide basic support in troubleshooting minor network or
+system issues and escalate complex problems to full-time engineers. Gain
+hands-on experience by shadowing experienced technicians during network
+setups. This internship may offer stipends or reimbursements (e.g., cell
+phone or internet reimbursements are provided).
+Employment Type: Internship (Full-time for a limited duration).
+Location: Willingdon Island, Kochi, Kerala, India.
+Source URL: Indeed – A2Z Institute Network Engineer Intern (Kochi)
+
+37. Job Title: Telecom Field Engineer (Fresher) – Integrated Wireless Solutions
+
+Required Experience: 0 years (trainee field role in telecom networking).
+Skills: Basic knowledge of wireless communications and RF (radio
+frequency) concepts. Ability to use surveying tools and smartphones for
+field tests. Willingness to travel extensively for field surveys and
+testing. Good observation and reporting skills.
+Responsibilities: Conduct RF site surveys and audits for telecom network
+deployment. Perform drive tests to collect wireless network data and
+help optimize cellular network performance. Assist in network
+optimization by collecting signal strength and quality measurements.
+Document findings from site audits and tests and report back to senior
+telecom engineers. Ensure that all field data is gathered according to
+the project guidelines. This role is field-oriented, involving travel to
+various cell sites and test routes.
+Employment Type: Full-time, On-site (field work across regions).
+Location: Various locations in India (role might require travel in a
+specific telecom circle or pan-India).
+Source URL: Indeed – Telecom Engineer (Fresher Field) at Integrated
+Wireless
+
+38. Job Title: Network Engineer – L1/L2 Support – Acma Computers Pvt. Ltd.
+
+Required Experience: 2–5 years.
+Skills: Experience in enterprise network support at Level 1 and Level 2.
+Solid understanding of common networking issues and their resolution.
+Familiar with troubleshooting of switches, routers, and basic firewall
+issues. Good communication skills to interact with clients and internal
+teams. Ability to follow escalation procedures.
+Responsibilities: Provide L1 and L2 network support to clients,
+resolving routine network connectivity problems and performing
+configurations under supervision. Handle network incidents reported by
+customers – diagnose and fix issues or escalate to L3 if necessary.
+Coordinate with the internal engineering team for complex problems and
+with client’s IT teams for changes. Monitor network alerts and react to
+ensure minimal downtime. Create and update tickets for each incident,
+detailing the resolution steps. (For more details or application,
+candidates contact the company via provided email as per job listing).
+Employment Type: Full-time, On-site.
+Location: Andheri East, Mumbai, Maharashtra, India.
+Source URL: Glassdoor – Acma Computers Network Engineer L1/L2 (Mumbai)
+
+39. Job Title: Hardware Networking Engineer – Big Bee Consultant
+
+Required Experience: ~4–6 years (mid-level, consultancy role).
+Skills: Strong understanding of network performance optimization.
+Ability to collaborate with network architects on design improvements.
+Experience updating and maintaining server and network equipment. Good
+analytical approach to network tuning.
+Responsibilities: Collaborate with network architects to optimize client
+network designs for better performance. Establish and maintain network
+performance by regularly tuning network configurations and ensuring
+efficient operation. Update data servers and network equipment with the
+latest patches or firmware as needed to improve reliability. Provide
+consulting to clients on improving their network setups. Possibly
+oversee or implement network upgrades for clients in line with best
+practices.
+Employment Type: Full-time, On-site (consulting at client sites as
+required).
+Location: East of Kailash, Delhi, India.
+Source URL: Indeed – Big Bee Consultant Hardware Networking Engineer
+(Delhi)
+
+40. Job Title: Systems Engineer – IT, RF & Satellite – Megasat Technologies Pvt. Ltd.
+
+Required Experience: 5+ years in IT infrastructure with exposure to RF
+(radio frequency) and satellite technology.
+Skills: Professional experience in IT infrastructure management, plus
+knowledge of RF systems and satellite communications. Ability to provide
+technical leadership and mentorship to junior engineers. Competency in
+network systems, possibly including satellite link budgeting, RF
+equipment configuration, and general IT networking. Strong analytical
+and project management skills.
+Responsibilities: Provide technical leadership in projects involving IT
+infrastructure and satellite/RF systems. Design and oversee
+implementation of network systems that integrate with satellite
+communications (e.g., VSAT networks) and RF components. Mentor junior
+engineers in the team, guiding them on best practices across networking
+and RF domains. Ensure that the infrastructure meets reliability and
+performance standards required for satellite communications.
+Troubleshoot complex issues that span across standard IT networks and
+wireless/satellite links. Coordinate with external satellite service
+providers or RF equipment vendors when deploying new solutions. Document
+system configurations and maintain compliance with any regulatory
+requirements for RF/satellite operations.
+Employment Type: Full-time, On-site.
+Location: Greater Kailash, Delhi, India.
+Source URL: Indeed – Megasat Systems Engineer (IT/RF/Satellite, Delhi)
+
+41. Job Title: Network Engineer – Team Computers Pvt. Ltd. (L2 Engineer)
+
+Required Experience: ~4–6 years.
+Skills: Experience in managing enterprise networks, especially in a
+multi-office environment. Skills in configuring switches, routers,
+wireless APs; understanding of cloud-hybrid networks. Ability to handle
+escalated support issues and implement network changes. Good
+documentation skills.
+Responsibilities: Manage daily network operations for clients or
+internal network at L2 level – including configuration changes, firmware
+upgrades, and proactive maintenance. Support and troubleshoot complex
+network incidents that L1 engineers escalate, working toward quick
+resolution. Implement network improvements or expansions (e.g.,
+integrating new branch networks, enhancing Wi-Fi coverage, etc.).
+Maintain network documentation and change logs. Work closely with
+network managers to plan capacity and architecture changes. (Team
+Computers’ network engineers often work on client projects involving
+varied environments.)
+Employment Type: Full-time, On-site.
+Location: New Delhi, India (with projects possibly across client
+locations).
+Source URL: Glassdoor – Team Computers Network Engineer L2 (Delhi)
+
+42. Job Title: Network Security Engineer – Intellisolvers LLP
+
+Required Experience: ~2–4 years.
+Skills: Knowledge of network security tools and practices. Ability to
+manage firewall rules, VPN configurations, and intrusion
+detection/prevention systems. Familiarity with security incident
+handling and monitoring. Relevant certs (e.g., CCNA Security, CEH)
+beneficial.
+Responsibilities: Implement and maintain network security measures for
+clients – including firewall configuration, VPN setup, and monitoring of
+security events. Respond to and investigate security incidents or
+anomalies in network traffic. Work with senior security consultants to
+enforce best practices and security policies on network devices. Assist
+in periodic vulnerability assessments or penetration tests on networks,
+and remediate findings. Document all security configurations and keep
+access control lists updated. Possibly provide job-support or part-time
+consulting for specific security projects (as indicated by job type).
+(This role may be a part-time “job support” position focusing on
+specific areas like firewall and VPN management.)
+Employment Type: Part-time / Consulting (as per listing).
+Location: Delhi, India (remote support possible if it’s a consultant
+role).
+Source URL: Glassdoor – Intellisolvers Network Security Engineer (Job
+Support)
+
+43. Job Title: Senior Network Engineer – Frontline Managed Services (Remote)
+
+Required Experience: 5+ years (senior/lead role).
+Skills: Advanced network engineering skills in a managed services
+environment. Experience mentoring junior engineers. Familiarity with
+network integration during mergers or office build-outs. Expertise in
+routing (incl. BGP, OSPF) and wireless networking. Ability to work
+independently in a fully remote setting.
+Responsibilities: Mentor and provide guidance to junior network
+engineers and operations teams. Assist with complex projects such as
+network integrations during company mergers and setting up networks for
+new office locations. Troubleshoot advanced routing issues and wireless
+network problems across LAN/WAN environments. Maintain network
+documentation and ensure knowledge transfer within the team. Support a
+global network infrastructure as part of a distributed team, ensuring
+high performance and security of client networks. Collaborate with
+clients and internal stakeholders via remote tools to resolve escalated
+network incidents.
+Employment Type: Full-time, Remote (work-from-home).
+Location: Remote in India (company HQ in US; this role supports global
+operations from India).
+Source URL: Indeed – Frontline Managed Services Sr. Network Engineer
+(Remote)
+
+44. Job Title: Network & Infrastructure Engineer – Particle14 Infotech (Remote)
+
+Required Experience: 3–6 years in network/infrastructure roles.
+Skills: Experience managing LAN/WAN, VPNs, firewalls, switches, and
+servers in a combined IT infrastructure role. Rockwell Automation
+ThinManager expertise is specifically required (for managing ThinManager
+servers/clients). Solid knowledge of networking protocols (TCP/IP, DNS,
+DHCP, VLANs, VPN). Familiarity with Windows Server environments and
+virtualization (VMware/Hyper-V). Strong troubleshooting skills across
+both network and system domains. Industrial automation network
+experience (e.g. SCADA/PLC) is a plus.
+Responsibilities: Manage and maintain overall IT network infrastructure,
+including LAN/WAN connectivity, firewalls, VPN tunnels, switches, and
+server systems. Configure and support ThinManager environments – setting
+up ThinManager servers and thin clients, adding new clients, and
+integrating necessary software into the ThinManager ecosystem.
+Troubleshoot infrastructure issues related to network or ThinManager
+(e.g., connectivity problems between thin clients and servers). Ensure
+data security and regular backups across the network; maintain high
+availability of systems. Collaborate with cross-functional teams
+(software, automation engineers) to support infrastructure needs for
+projects. Implement network and server configurations following best
+practices, and optimize performance where possible. Document
+configurations, changes, and procedures for both network and ThinManager
+setups. Stay updated on ThinManager updates and networking best
+practices, suggesting improvements to current setup.
+Employment Type: Full-time, Remote (Work From Home).
+Location: Remote – company based in Noida, India (role is WFH with
+occasional on-site in Noida if required).
+Source URL: Indeed – Particle14 Network & Infrastructure Engineer
+(Remote)
+
+45. Job Title: Network Engineer – ShyftLabs (Hybrid)
+
+Required Experience: 4+ years managing complex WAN/LAN environments.
+Skills: Strong system design and data structure knowledge applied to
+network solutions. Proficient in enterprise wireless networks
+(Cisco/Mist Wi-Fi), Cisco switches, VoIP systems, and network monitoring
+platforms. Experience with SD-WAN (e.g., VMware VeloCloud) and network
+performance tools (SevOne, LogicMonitor, etc.). Ability to manage ~375+
+node LANs, including routing protocols (BGP, OSPF, MPLS) and advanced
+network features (VXLAN, firewall ACLs, IPSEC tunnels). CCNA or
+equivalent certification required; CCNP preferred. Strong documentation
+(using Jira, etc.) and change management skills.
+Responsibilities: Infrastructure Maintenance: Manage and maintain the
+enterprise network design and equipment, including SD-WAN Edges
+(VeloCloud), switches, and wireless access points. Establish performance
+baselines and thresholds for network devices (SD-WAN edge devices, APs,
+etc.) and perform trend analysis to proactively mitigate issues. Support
+& Troubleshooting: Resolve Tier-1 escalated issues and coordinate with
+core network support teams for complex problems. Provide Tier-2 support
+for store/branch network issues, including wireless connectivity and
+routing problems. Troubleshoot using the OSI model, validating each
+network layer to isolate issues. Use monitoring tools (SevOne,
+LogicMonitor, Sumo Logic, VeloCloud Orchestrator, Mist/Cisco portals,
+etc.) to monitor network health and quickly address incidents. Network
+Configuration & Changes: Implement network configuration changes
+(switch/router configs, firewall ACL updates) and assess when changes
+require formal approval to avoid disruptions. Maintain TCP/IP
+configurations across LAN/WAN and ensure connectivity is optimized.
+Documentation & Reporting: Create and maintain technical network
+diagrams of the LAN/WAN architecture for current and new
+implementations. Track incident resolutions and weekly tasks via
+ticketing systems and provide regular updates to the Network Manager.
+Document all changes and tasks in Jira or similar platforms, ensuring
+knowledge is captured for the team. Collaboration & Continuous
+Improvement: Work with team leads to research and introduce new network
+technologies that improve employee productivity and network efficiency.
+Manage network ACLs using next-gen firewalls and SD-WAN technologies as
+needed. Keep abreast of infrastructure growth – design additional file
+server structures or network capacity expansions as the organization
+grows. Maintain knowledge of current infrastructure and upcoming trends,
+applying patches/updates to network firmware when required.
+Employment Type: Full-time, Hybrid (Noida office with some remote
+flexibility).
+Location: Noida, Uttar Pradesh, India.
+Source URL: Lever – ShyftLabs Network Engineer (Noida)
+
+46. Job Title: Network Engineer – Junosys Networks Pvt. Ltd.
+
+Required Experience: 0–0.5 years (Fresher to 6 months).
+Skills: Basic networking knowledge and eagerness to learn. Ability to
+follow instructions for network setups. Owning a two-wheeler (bike) for
+field visits is required for this role. Good communication for
+coordinating with senior engineers.
+Responsibilities: Coordinate with senior network engineers to assist in
+field installations and setting up network connections for clients.
+Perform on-site support tasks like pulling cables, mounting network
+devices, and checking connectivity under supervision. Maintain
+documentation of network configurations, installations, and service
+records for each client deployment. Ensure timely reporting of
+installation status and any issues encountered to the senior team.
+Travel to client locations as needed on short notice (hence the bike
+requirement) to support network setup or troubleshooting. This role
+offers a learning path from basic installation towards more advanced
+network management as experience grows.
+Employment Type: Full-time, On-site (field work included).
+Location: Indore, Madhya Pradesh, India.
+Source URL: Indeed – Junosys Networks Network Engineer (Indore)
+
+47. Job Title: Hardware & Network Engineer – Soltech TechServices Pvt. Ltd.
+
+Required Experience: ~0–4 years (fresher to mid-level).
+Skills: Routine IT system maintenance skills, basic network monitoring
+and security awareness. Ability to perform regular checks on system
+performance. Familiar with using antivirus or security tools to detect
+unauthorized access attempts. Good routine documentation habits.
+Responsibilities: Conduct routine system and network maintenance
+activities to ensure optimal performance of client systems. Monitor
+networks for security issues or anomalies and perform checks to prevent
+unauthorized access or breaches. Regularly update software patches and
+antivirus definitions as part of maintenance. Assist in troubleshooting
+both hardware issues (like replacing faulty components) and network
+issues (like restoring connectivity) in a timely manner. Keep logs of
+maintenance tasks, issues found, and resolutions applied for future
+reference. Respond quickly to any performance degradations and restore
+systems to proper working order.
+Employment Type: Full-time, On-site.
+Location: Vapi, Gujarat, India.
+Source URL: Indeed – Soltech TechServices Hardware & Network Engineer
+(Vapi)
+
+48. Job Title: System Engineer – Maksys Technology
+
+Required Experience: ~1–3 years.
+Skills: Ability to identify and resolve issues across network,
+connectivity, and server domains. Experience setting up hardware and
+installing software systems. Knowledge of operating systems and basic
+server administration. Good diagnostic skills for both network and
+system problems.
+Responsibilities: Identify and resolve network connectivity issues as
+well as server-related problems in a timely manner. Install and
+configure new hardware (servers, desktops) and software systems for
+company use. Provide support for both network and server operations,
+ensuring minimal downtime for users. Implement routine maintenance on
+systems such as applying updates, monitoring system health, and backing
+up data. Assist with any infrastructure upgrades or migrations under
+senior guidance. Ensure that all incidents (network or server) are
+logged and resolved or escalated according to company procedures.
+Employment Type: Full-time, On-site.
+Location: Calicut (Kozhikode), Kerala, India.
+Source URL: Indeed – Maksys Technology System Engineer (Calicut)
+
+49. Job Title: Desktop Engineer – Triedge Solutions
+
+Required Experience: ~0–1 years (entry-level IT support).
+Skills: Degree or certification in Hardware & Networking is preferred.
+Knowledge of MS Office configuration, email setup, and troubleshooting.
+Ability to format systems and join them to a domain network. Basic
+understanding of Windows OS maintenance and user support.
+Responsibilities: Set up and troubleshoot MS Office and email
+configurations on user machines. Perform system formatting (re-imaging
+PCs) and ensure proper domain joining for new or re-purposed machines.
+Provide desktop support to end-users, resolving issues related to
+hardware peripherals, OS errors, and connectivity on their PCs. Assist
+in maintaining an inventory of IT assets and ensure each machine meets
+the company’s network/domain requirements. Work under IT manager’s
+guidance to enforce desktop security policies (antivirus installation,
+updates, etc.). Document issues resolved and steps taken for future
+reference.
+Employment Type: Full-time, On-site.
+Location: Mumbai, Maharashtra, India.
+Source URL: Indeed – Triedge Solutions Desktop Engineer (Mumbai)
+
+50. Job Title: Desktop Support Engineer – Money Honey Financial Services
+
+Required Experience: 0 years (open to freshers).
+Skills: Basic PC hardware assembly and troubleshooting skills.
+Familiarity with connecting and maintaining peripheral devices
+(printers, scanners) on a network. Understanding of routine maintenance
+tasks for desktops.
+Responsibilities: Assemble and set up desktop computers for employees,
+ensuring all components are properly installed. Regularly maintain and
+troubleshoot company peripheral devices (printers, scanners) and network
+devices to ensure they function correctly. Perform scheduled check-ups
+on desktop hardware and apply updates or fixes as needed. Provide
+first-level support to staff for any desktop or peripheral-related
+issues; coordinate repairs or replacements of faulty equipment. Since
+this is an entry-level role, job types include Full-time with potential
+rotation in various IT duties to gain experience. Document maintenance
+activities and keep track of inventory of spare parts.
+Employment Type: Full-time, On-site (Freshers welcome).
+Location: Goregaon, Mumbai, Maharashtra, India.
+Source URL: Indeed – Money Honey Financial Desktop Support (Mumbai)
+
+51. Job Title: IT Support Engineer – Ogni Esco Private Limited
+
+Required Experience: 0–2 years (entry-level IT help desk).
+Skills: Ability to diagnose and troubleshoot hardware, software, and
+network-related problems faced by end-users. Knowledge of common desktop
+operating systems and basic network connectivity. Good communication
+skills to support users and log issues. Familiarity with ticketing
+systems is a plus.
+Responsibilities: Identify, troubleshoot, and resolve a variety of
+technical problems (hardware, software, network) encountered by
+end-users in the organization. Act as an IT help desk point of contact,
+logging user-reported issues and resolving them or escalating as
+appropriate. Assist users with setting up new equipment and software,
+and provide basic training on IT systems if needed. Perform installation
+and configuration of systems and applications for new employees. Ensure
+all support requests are handled promptly and follow up to confirm
+resolution. Document solutions to frequent issues in an FAQ or knowledge
+base. The role might include health insurance benefits as indicated by
+the listing.
+Employment Type: Full-time, On-site.
+Location: Jubilee Hills, Hyderabad, Telangana, India.
+Source URL: Indeed – Ogni Esco IT Support Engineer (Hyderabad)
+
+52. Job Title: Network Engineer – AV Groups
+
+Required Experience: 0–4 years (including freshers with good knowledge).
+Skills: Understanding of network configuration and the importance of
+record-keeping. Ability to document network setups, repairs, and
+upgrades diligently. Basic network troubleshooting knowledge and
+willingness to learn from senior engineers. Good organizational skills
+for maintaining logs.
+Responsibilities: Maintain up-to-date documentation of all network
+configurations, repair activities, and upgrade actions for the company’s
+networks. Assist in performing network repairs or upgrades as directed
+by senior network staff, making sure each change is recorded. Contribute
+to routine monitoring of the network and report any anomalies. Since
+freshers with good knowledge can apply, the role will likely involve
+shadowing experienced engineers and gradually taking on more independent
+tasks. Ensure that any changes to the network are reflected in the
+configuration documents and that backup configurations are kept.
+Employment Type: Full-time, On-site.
+Location: Raipur, Chhattisgarh, India.
+Source URL: Indeed – AV Groups Hardware & Network Engineer (Raipur)
+
+53. Job Title: IT Support Engineer – RC Centerprises
+
+Required Experience: ~1–3 years.
+Skills: Ability to execute and document systems/network design and
+implementation. Experience in testing and administrating IT components
+to ensure they meet business needs. Solid foundation in both systems
+(servers, OS) and networking. Strong organizational and multitasking
+skills.
+Responsibilities: Execute tasks in systems and network design,
+implementation, and testing to ensure all components (servers, network
+devices, etc.) work together to meet business requirements. Create
+documentation for the design and implementation processes, ensuring that
+any new system or network setup is well-recorded. Administer and test
+system components – for example, setting up a new server and verifying
+network connectivity, or configuring a new network link and testing
+throughput. Work as part of a project team to deploy new IT
+infrastructure, and perform post-deployment testing to validate
+performance. Ensure that the integrated system meets the intended needs
+of the business (e.g., sufficient capacity, redundancy, security).
+Provide feedback and improvement suggestions for design if issues are
+encountered during testing.
+Employment Type: Full-time, On-site.
+Location: Ambattur, Chennai, Tamil Nadu, India.
+Source URL: Indeed – RC Centerprises IT Support Engineer (Chennai)
+
+54. Job Title: IT Support Engineer Intern – Amyntor Tech Solutions Pvt. Ltd.
+
+Required Experience: Internship (3-month duration; suitable for freshers
+or final-year students).
+Skills: Basic network troubleshooting knowledge (connectivity, routing
+issues). Understanding of fundamental networking concepts (IP
+addressing, ping/traceroute use). Quick learner with ability to follow
+guidance in resolving issues. Good communication to report findings.
+Responsibilities: Troubleshoot and resolve network-related issues as
+assigned, including connectivity problems, routing errors, and
+performance bottlenecks on a small scale. Work under the mentorship of
+senior engineers to optimize network performance in lab or test
+environments. Assist with minor configuration changes or tests on
+network devices under supervision. Document any issues found and the
+steps taken to resolve or escalate them. The internship includes a
+stipend and is focused on practical learning, so the intern will likely
+rotate through different support scenarios to gain experience. By the
+end of the 3 months, the intern should have exposure to real-world
+network support tasks and improved problem-solving skills.
+Employment Type: Internship (Full-time for internship period).
+Location: Kulathur, Thiruvananthapuram (Trivandrum), Kerala, India.
+Source URL: Indeed – Amyntor Tech IT Support Intern (Kerala)
+
+55. Job Title: VoIP Engineer – Clado Solutions
+
+Required Experience: ~1–2 years in VoIP/telecom or IT support (entry to
+mid-level).
+Skills: Basic knowledge of Linux systems and common network tools.
+Understanding of VoIP/PBX systems and protocols. Ability to provide Tier
+1 & Tier 2 technical support for voice systems. Networking fundamentals
+knowledge is a bonus and aids in diagnosing VoIP issues. Good customer
+support skills for assisting clients with VoIP issues.
+Responsibilities: Work with basic Linux systems and network tools to
+configure or troubleshoot VoIP services. Provide Tier-1 and Tier-2
+support for VoIP and PBX (Private Branch Exchange) systems – handling
+routine issues like call quality problems, registration failures, or
+feature setup for users. Escalate more complex voice network issues to
+higher-level engineers if beyond Tier-2 scope. Monitor VoIP systems for
+any alerts or performance issues. Assist in maintaining the VoIP
+infrastructure, which may include tasks like updating PBX software,
+provisioning new IP phones, or adjusting dial plans as needed. Document
+known issues and their resolutions for the knowledge base. The role
+expects the engineer to grow in networking and Linux knowledge to
+improve VoIP support capabilities (since networking/Linux knowledge is
+noted as a bonus).
+Employment Type: Full-time, On-site.
+Location: Kottayam, Kerala, India.
+Source URL: Indeed – Clado Solutions VoIP Engineer (Kottayam)
+
+56. Job Title: Graduate Engineer Trainee (Network/IT) – ATMAN Solutions
+
+Required Experience: 0 years (recent engineering graduates).
+Skills: Basic understanding of network engineering and IT principles.
+Ability to learn from senior engineers and adapt quickly. Good teamwork
+and communication skills. Ambition to grow into team lead roles with
+experience.
+Responsibilities: Assist senior engineers in various tasks including
+network design, development, and testing as part of a trainee program.
+Participate in on-the-job training across different functions – e.g.,
+helping with network deployments, writing test cases, or drafting
+documentation under guidance. Learn how to perform network
+troubleshooting and gradually handle small tasks independently. The
+trainee will also be groomed for future growth: with further experience,
+this role is expected to take on leadership or mentoring
+responsibilities as noted (e.g., eventually team lead or senior engineer
+roles). Track progress in a structured training plan and complete any
+evaluations or projects assigned during the training period.
+Employment Type: Full-time, On-site (Trainee program).
+Location: Ahmedabad, Gujarat, India.
+Source URL: Indeed – ATMAN Solutions Graduate Engineer Trainee
+(Ahmedabad)
+
+57. Job Title: Network Engineer (Global Operations) – NTT DATA (Managed Services)
+
+Required Experience: 3+ years (at least) in network operations, with
+some cloud/hybrid environment experience.
+Skills: Experience managing global network infrastructure in a hybrid
+cloud environment. Familiarity with cloud networking concepts and
+on-premise network integration. Strong operational support skills for a
+large enterprise network. Ability to adhere to ITIL processes for
+incident/change management.
+Responsibilities: Manage and support the operations of a global network
+that spans on-premises and cloud environments. Ensure connectivity and
+performance across the hybrid network, handling incidents promptly to
+meet SLAs. Work on network change implementations (e.g., cloud VPC
+connectivity, data center link upgrades) with proper planning and
+minimal disruption. Monitor network components (routers, switches, VPN
+gateways, cloud networking services) and optimize as needed for
+throughput and reliability. Collaborate with cloud teams to align
+network configurations (e.g., connecting corporate network to cloud
+resources securely). Document network configurations and changes,
+especially where on-prem and cloud networks intersect. Possibly
+participate in on-call rotations to handle global after-hours issues.
+Employment Type: Full-time, On-site.
+Location: Mumbai, Maharashtra, India (with coordination across global
+offices).
+Source URL: Indeed – Senior Network Engineer (Hybrid/Cloud Ops)
+
+58. Job Title: AWS/DevOps Cloud Engineer – EMM ARR Global Technologies
+
+Required Experience: ~3–5 years.
+Skills: Experience in creating and managing networks in cloud
+environments (AWS VPCs) and container platforms (Kubernetes).
+Familiarity with DevOps practices for cloud infrastructure. Ability to
+configure network components in cloud (subnets, security groups, etc.).
+Basic Kubernetes networking knowledge (pods, nodes, services).
+Responsibilities: Design and build network infrastructure within AWS
+VPCs as part of cloud deployments. Create network nodes and pods in
+Kubernetes environments, ensuring proper network policies and
+connectivity in the cluster. Plan and configure networking components
+for cloud-based solutions, including routing, security groups, and VPNs
+to on-prem systems. Monitor and optimize cloud network performance and
+cost. Work closely with DevOps and development teams to ensure that
+network architecture supports application needs. The role includes both
+development (infrastructure as code possibly) and operational
+maintenance of cloud networks. Document cloud network setups and any
+changes made.
+Employment Type: Full-time, On-site (with possibility of some remote
+work given DevOps nature).
+Location: K.R. Puram, Bengaluru, Karnataka, India.
+Source URL: Indeed – EMM ARR AWS/DevOps Cloud Engineer (Bengaluru)
+
+59. Job Title: Service Engineer (Hardware/Network) – Bioscreen Instruments
+
+Required Experience: ~0–2 years.
+Skills: Basic knowledge of hardware, software, and network
+configurations of specialized equipment. Ability to train others and
+optimize product configurations. Good technical communication skills.
+Responsibilities: Install and optimize hardware, software, and network
+products for the company’s instrumentation solutions at client sites.
+Train other field engineers and customers in the use and configuration
+of these solutions. Configure products to ensure they operate correctly
+on client networks (which may involve setting up network connections for
+instruments, calibrating devices, etc.). Provide ongoing maintenance and
+support for the installed systems, including both hardware fixes and
+network connectivity troubleshooting. Act as a liaison between the
+company and customer for all technical matters on the installed
+products. Document configurations and any custom setups done for each
+client.
+Employment Type: Full-time, On-site (with travel to customer sites).
+Location: Mumbai, Maharashtra, India (field work likely in Navy Nagar
+area and elsewhere).
+Source URL: Indeed – Bioscreen Service Engineer (Mumbai)
+
+60. Job Title: Network Engineer – 4 Bell Technology
+
+Required Experience: ~5–7 years (mid-senior level; salary ~₹10–12 LPA
+indicates experienced role).
+Skills: Strong network design and troubleshooting skills. Experience
+with enterprise network projects. Ability to handle client
+communications and projects independently. Familiar with advanced
+networking technologies in use (could include SD-WAN, advanced routing,
+etc.).
+Responsibilities: Oversee network engineering projects for clients,
+designing and implementing solutions as per requirements. Likely manage
+a small team or coordinate with junior engineers given the seniority.
+Ensure that network deployments meet technical specifications and
+quality standards. Troubleshoot escalated issues from junior team
+members or from client sites. Communicate with clients to gather
+requirements and update on project progress. Manage project timelines
+and deliverables for network setup or migrations. Keep technical
+documentation and network diagrams updated for each project. Possibly
+engage in pre-sales or technical consulting activities given experience
+level.
+Employment Type: Full-time, On-site.
+Location: Pune, Maharashtra, India.
+Source URL: Glassdoor – 4 Bell Technology Network Engineer (Pune)
+
+100 Fresher Network Engineer Job Vacancies | Indeed
+
+Konverge Technologies Private Limited hiring Field Network
+Engineer-Fresher Job in Pune | Glassdoor
+
+100 Fresher Network Engineer Job Vacancies | Indeed
+
+100 Fresher Network Engineer Job Vacancies | Indeed
+
+Sinrorobotics Private Limited hiring Network Engineer Job in India |
+Glassdoor
+
+iPAC Automation Pvt Ltd hiring Network Engineer Job in India | Glassdoor
+
+DWF hiring Network Engineer Job in India | Glassdoor
+
+ASI-Apex Sourcing hiring Network Engineer L2/L3 Job in Delhi | Glassdoor
+
+MDS Global IT hiring Cisco Enterprise Network Engineer Job in Delhi |
+Glassdoor
+
+Careers_new | UpSmart Solutions
+
+Senior Network Engineer - Five9 | Built In
+
+Rootshell Enterprise Technologies ICC Network Engineer for AT&T |
+SmartRecruiters
+
+Toku Pte Ltd - Senior Network Engineer
+
+VSAM Technologies India Pvt Ltd hiring Senior Network Engineer Job in
+Bhikaji Cama Place | Glassdoor
+
+Xanika Infotech hiring Active Network Engineer Job in India | Glassdoor
+
+Secure Network Solutions India hiring Trainee-Network Security Engineer
+Job in Delhi | Glassdoor
+
+Xanika Infotech hiring Passive Network Engineer Job in Gurgaon |
+Glassdoor
+
+100 Fresher Network Engineer Job Vacancies | Indeed
+
+8000 Network Automation Job Vacancies - Indeed
+
+200 Network Engineer Jobs Fresher Job Vacancies | Indeed
+
+Acma Computers Pvt Ltd hiring Network Engineer - L1 & L2 Job in India |
+Glassdoor
+
+50 Network Engineer L1 Job Vacancies in Chembur, Mumbai ...
+
+50 Network Engineer Experience 5 Year Job Vacancies in Delhi | Indeed
+
+5,000 Senior Network Engineer Job Vacancies | Indeed
+
+Network & Infrastructure Engineer - Remote - Indeed.com
+
+ShyftLabs - Network Engineer
+
+200 Senior Network Engineer Job Vacancies in Mumbai, Maharashtra
